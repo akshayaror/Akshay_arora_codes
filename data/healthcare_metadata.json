@@ -1,0 +1,160 @@
+{
+  "dimension_sets": [
+    {
+      "name": "Set1",
+      "dimensions": [
+        "hospital_level",
+        "department_level",
+        "ward_level"
+      ],
+      "values": {
+        "hospital_level": [
+          "General Hospital",
+          "Specialty Clinic",
+          "Emergency Center"
+        ],
+        "department_level": [
+          "Cardiology",
+          "Neurology",
+          "Orthopedics",
+          "Emergency"
+        ],
+        "ward_level": [
+          "ICU",
+          "General Ward",
+          "Emergency Room",
+          "Outpatient"
+        ]
+      }
+    },
+    {
+      "name": "Set2",
+      "dimensions": [
+        "patient_type_level",
+        "treatment_level"
+      ],
+      "values": {
+        "patient_type_level": [
+          "Inpatient",
+          "Outpatient",
+          "Emergency"
+        ],
+        "treatment_level": [
+          "Surgery",
+          "Medication",
+          "Therapy",
+          "Diagnostic"
+        ]
+      }
+    }
+  ],
+  "hybrid_hierarchies": [
+    {
+      "name": "Hospital*Department",
+      "dimensions": [
+        "hospital_level",
+        "department_level"
+      ],
+      "parents": [
+        "hospital_level",
+        "department_level"
+      ],
+      "values": [
+        "General Hospital*Cardiology",
+        "General Hospital*Neurology",
+        "Specialty Clinic*Cardiology",
+        "Specialty Clinic*Orthopedics",
+        "Emergency Center*Emergency"
+      ]
+    },
+    {
+      "name": "Department*Treatment",
+      "dimensions": [
+        "department_level",
+        "treatment_level"
+      ],
+      "parents": [
+        "department_level",
+        "treatment_level"
+      ],
+      "values": [
+        "Cardiology*Surgery",
+        "Cardiology*Medication",
+        "Neurology*Therapy",
+        "Orthopedics*Surgery",
+        "Emergency*Diagnostic"
+      ]
+    }
+  ],
+  "kpis": [
+    {
+      "name": "patient_satisfaction",
+      "display_name": "Patient Satisfaction",
+      "unit": "score",
+      "direction": "higher_better",
+      "base_value": 85.0
+    },
+    {
+      "name": "wait_time",
+      "display_name": "Wait Time",
+      "unit": "minutes",
+      "direction": "lower_better",
+      "base_value": 30.0
+    },
+    {
+      "name": "treatment_success_rate",
+      "display_name": "Treatment Success Rate",
+      "unit": "percentage",
+      "direction": "higher_better",
+      "base_value": 92.0
+    },
+    {
+      "name": "staff_efficiency",
+      "display_name": "Staff Efficiency",
+      "unit": "score",
+      "direction": "higher_better",
+      "base_value": 80.0
+    },
+    {
+      "name": "resource_utilization",
+      "display_name": "Resource Utilization",
+      "unit": "percentage",
+      "direction": "higher_better",
+      "base_value": 75.0
+    }
+  ],
+  "causal_relationships": [
+    {
+      "cause_kpi": "wait_time",
+      "effect_kpi": "patient_satisfaction",
+      "relationship_type": "inverse",
+      "strength": 0.8
+    },
+    {
+      "cause_kpi": "staff_efficiency",
+      "effect_kpi": "treatment_success_rate",
+      "relationship_type": "direct",
+      "strength": 0.7
+    },
+    {
+      "cause_kpi": "resource_utilization",
+      "effect_kpi": "staff_efficiency",
+      "relationship_type": "direct",
+      "strength": 0.6
+    },
+    {
+      "cause_kpi": "treatment_success_rate",
+      "effect_kpi": "patient_satisfaction",
+      "relationship_type": "direct",
+      "strength": 0.9
+    }
+  ],
+  "time_periods": [
+    "2024-01-01",
+    "2024-01-08",
+    "2024-01-15",
+    "2024-01-22",
+    "2024-01-29"
+  ],
+  "max_traversal_depth": 3
+}
