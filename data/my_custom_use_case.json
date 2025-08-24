@@ -1,0 +1,92 @@
+{
+  "dimension_sets": [
+    {
+      "name": "Set1",
+      "dimensions": [
+        "country_level",
+        "state_level",
+        "city_level"
+      ],
+      "values": {
+        "country_level": [
+          "Your Country 1",
+          "Your Country 2"
+        ],
+        "state_level": [
+          "Your State 1",
+          "Your State 2",
+          "Your State 3"
+        ],
+        "city_level": [
+          "Your City 1",
+          "Your City 2",
+          "Your City 3",
+          "Your City 4"
+        ]
+      }
+    },
+    {
+      "name": "Set2",
+      "dimensions": [
+        "category_level",
+        "product_level"
+      ],
+      "values": {
+        "category_level": [
+          "Your Category 1",
+          "Your Category 2"
+        ],
+        "product_level": [
+          "Your Product 1",
+          "Your Product 2",
+          "Your Product 3"
+        ]
+      }
+    }
+  ],
+  "kpis": [
+    {
+      "name": "your_kpi_1",
+      "display_name": "Your KPI 1 Display Name",
+      "unit": "your_unit",
+      "direction": "higher_better",
+      "base_value": 1000.0
+    },
+    {
+      "name": "your_kpi_2",
+      "display_name": "Your KPI 2 Display Name",
+      "unit": "currency",
+      "direction": "higher_better",
+      "base_value": 50000.0
+    },
+    {
+      "name": "your_kpi_3",
+      "display_name": "Your KPI 3 Display Name",
+      "unit": "percentage",
+      "direction": "lower_better",
+      "base_value": 5.0
+    }
+  ],
+  "causal_relationships": [
+    {
+      "cause_kpi": "your_kpi_1",
+      "effect_kpi": "your_kpi_2",
+      "relationship_type": "direct",
+      "strength": 0.8
+    },
+    {
+      "cause_kpi": "your_kpi_2",
+      "effect_kpi": "your_kpi_3",
+      "relationship_type": "inverse",
+      "strength": 0.6
+    }
+  ],
+  "time_periods": [
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4"
+  ],
+  "anomaly_threshold": 50.0,
+  "max_traversal_depth": 2
+}

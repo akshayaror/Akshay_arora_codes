@@ -1,0 +1,341 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for chat messages */
+@layer components {
+  .message-content {
+    line-height: 1.6;
+  }
+  
+  .message-content ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0.5rem 0;
+  }
+  
+  .message-content li {
+    margin: 0.25rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+  }
+  
+  .message-content li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: hsl(var(--primary));
+    font-weight: bold;
+  }
+  
+  .message-content strong {
+    color: hsl(var(--primary));
+    font-weight: 600;
+  }
+  
+  /* Anomaly Analyzer Graph Styles */
+  .anomalous-high {
+    background-color: #fef2f2 !important;
+    border: 2px solid #dc2626 !important;
+    color: #dc2626 !important;
+    box-shadow: 0 0 10px rgba(220, 38, 38, 0.3);
+  }
+  
+  .anomalous-medium {
+    background-color: #fffbeb !important;
+    border: 2px solid #f59e0b !important;
+    color: #d97706 !important;
+    box-shadow: 0 0 8px rgba(245, 158, 11, 0.3);
+  }
+  
+  .anomalous-low {
+    background-color: #f0fdf4 !important;
+    border: 2px solid #16a34a !important;
+    color: #15803d !important;
+    box-shadow: 0 0 6px rgba(22, 163, 74, 0.3);
+  }
+  
+  .default {
+    background-color: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    color: #374151 !important;
+  }
+}
+
+/* Deutsche Telekom Knowledge Graph Chatbot Design System
+All colors MUST be HSL. */
+
+@layer base {
+  :root {
+    /* Deutsche Telekom Brand Colors */
+    --dt-magenta: 323 100% 58%;
+    --dt-magenta-dark: 323 100% 45%;
+    --dt-magenta-light: 323 100% 70%;
+    --dt-blue: 200 100% 50%;
+    --dt-red: 0 100% 50%;
+    --dt-yellow: 45 100% 50%;
+    
+    /* Dark Theme Base */
+    --background: 210 24% 6%;
+    --foreground: 210 40% 98%;
+
+    --card: 210 24% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 210 24% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 323 100% 58%;
+    --primary-foreground: 210 24% 6%;
+
+    --secondary: 210 24% 12%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 24% 10%;
+    --muted-foreground: 215.4 16.3% 65%;
+
+    --accent: 323 100% 58%;
+    --accent-foreground: 210 24% 6%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 24% 15%;
+    --input: 210 24% 12%;
+    --ring: 323 100% 58%;
+
+    --radius: 0.5rem;
+    
+    /* Knowledge Graph Colors */
+    --node-customer: 200 100% 50%;
+    --node-product: 323 100% 58%;
+    --node-geography: 0 100% 50%;
+    --node-order: 45 100% 50%;
+    --node-default: 210 24% 20%;
+    
+    /* Graph Effects */
+    --glow-primary: 0 0 20px hsl(var(--dt-magenta) / 0.5);
+    --glow-secondary: 0 0 15px hsl(var(--dt-blue) / 0.4);
+    --glow-danger: 0 0 15px hsl(var(--dt-red) / 0.4);
+    
+    /* Animations */
+    --pulse-duration: 2s;
+    --traverse-duration: 1s;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Knowledge Graph Custom Styles */
+@layer components {
+  .graph-container {
+    @apply relative w-full h-full bg-card border border-border rounded-lg overflow-hidden;
+  }
+  
+  .chat-container {
+    @apply bg-card border border-border rounded-lg flex flex-col h-full;
+  }
+  
+  .message-bot {
+    @apply bg-secondary text-secondary-foreground;
+  }
+  
+  .message-user {
+    @apply bg-primary text-primary-foreground ml-auto;
+  }
+  
+  .node-glow {
+    filter: drop-shadow(var(--glow-primary));
+  }
+  
+  .node-pulse {
+    animation: pulse var(--pulse-duration) ease-in-out infinite;
+  }
+  
+  .traversal-path {
+    stroke: hsl(var(--dt-magenta));
+    stroke-width: 3;
+    animation: traverse var(--traverse-duration) ease-in-out;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.05); }
+}
+
+@keyframes traverse {
+  0% { stroke-dasharray: 5 10; stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 15; }
+}
+
+/* React Flow Custom Styles */
+.react-flow__node {
+  @apply rounded-full flex items-center justify-center text-xl font-black;
+  width: 300px !important;
+  height: 300px !important;
+  min-width: 300px !important;
+  min-height: 300px !important;
+  transition: all 0.3s ease;
+  word-wrap: break-word;
+  white-space: pre-line;
+  text-align: center;
+  line-height: 1.5;
+  font-weight: 900 !important;
+  font-size: 20px !important;
+  background-color: white !important;
+  border: 8px solid #3b82f6 !important;
+  box-shadow: 0 20px 50px rgba(59, 130, 246, 0.6) !important;
+  color: #1f2937 !important;
+  z-index: 10 !important;
+  opacity: 1 !important;
+  padding: 40px !important;
+}
+
+/* React Flow Edge Styles */
+.react-flow__edge {
+  stroke-width: 4px !important;
+  opacity: 0.8 !important;
+}
+
+.react-flow__edge-path {
+  stroke-width: 4px !important;
+  opacity: 0.8 !important;
+}
+
+.react-flow__node:hover {
+  transform: scale(1.05) !important;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4) !important;
+  z-index: 15 !important;
+}
+
+.react-flow__node.selected {
+  transform: scale(1.1) !important;
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.8) !important;
+  z-index: 20 !important;
+  border: 8px solid #3b82f6 !important;
+}
+
+.react-flow__node.default {
+  background-color: white !important;
+  border: 2px solid #e5e7eb !important;
+  color: #374151 !important;
+}
+
+.react-flow__node.anomalous-high {
+  background-color: #fef2f2 !important;
+  border: 3px solid #dc2626 !important;
+  color: #dc2626 !important;
+  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.3) !important;
+}
+
+.react-flow__node.anomalous-medium {
+  background-color: #fffbeb !important;
+  border: 3px solid #f59e0b !important;
+  color: #d97706 !important;
+  box-shadow: 0 8px 25px rgba(245, 158, 11, 0.3) !important;
+}
+
+.react-flow__node.anomalous-low {
+  background-color: #f0fdf4 !important;
+  border: 3px solid #16a34a !important;
+  color: #15803d !important;
+  box-shadow: 0 8px 25px rgba(22, 163, 74, 0.3) !important;
+}
+
+.react-flow__node.customer {
+  @apply border-blue-500 bg-blue-500/20 text-blue-300;
+  box-shadow: 0 0 15px hsl(var(--node-customer) / 0.3);
+}
+
+.react-flow__node.product {
+  @apply border-primary bg-primary/20 text-primary;
+  box-shadow: 0 0 15px hsl(var(--dt-magenta) / 0.3);
+}
+
+.react-flow__node.geography {
+  @apply border-red-500 bg-red-500/20 text-red-300;
+  box-shadow: 0 0 15px hsl(var(--node-geography) / 0.3);
+}
+
+.react-flow__node.order {
+  @apply border-yellow-500 bg-yellow-500/20 text-yellow-300;
+  box-shadow: 0 0 15px hsl(var(--node-order) / 0.3);
+}
+
+.react-flow__node.default {
+  @apply border-muted-foreground bg-muted text-muted-foreground;
+}
+
+.react-flow__edge {
+  stroke: hsl(var(--border));
+  stroke-width: 1;
+}
+
+.react-flow__edge.highlighted {
+  stroke: hsl(var(--dt-magenta));
+  stroke-width: 3;
+  animation: traverse 2s ease-in-out infinite;
+}

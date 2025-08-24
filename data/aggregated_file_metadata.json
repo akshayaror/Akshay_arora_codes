@@ -1,0 +1,71 @@
+[
+    {
+        "filename": "country_level.csv",
+        "columns": [
+            "date",
+            "country",
+            "total_revenue",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "aov"
+        ],
+        "description": "Aggregated metrics at country level for 10 weekly periods."
+    },
+    {
+        "filename": "state_level.csv",
+        "columns": [
+            "date",
+            "country",
+            "state",
+            "total_revenue",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "aov"
+        ],
+        "description": "Aggregated metrics at state level for 10 weekly periods."
+    },
+    {
+        "filename": "city_level.csv",
+        "columns": [
+            "date",
+            "country",
+            "state",
+            "city",
+            "total_revenue",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "aov"
+        ],
+        "description": "Aggregated metrics at city level for 10 weekly periods."
+    },
+    {
+        "filename": "category_level.csv",
+        "columns": [
+            "date",
+            "category",
+            "total_revenue",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "aov"
+        ],
+        "description": "Aggregated metrics at product category level for 10 weekly periods."
+    },
+    {
+        "filename": "product_level.csv",
+        "columns": [
+            "date",
+            "product_name",
+            "category",
+            "total_revenue",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "aov"
+        ],
+        "description": "Aggregated metrics at product level for 10 weekly periods."
+    }
+]

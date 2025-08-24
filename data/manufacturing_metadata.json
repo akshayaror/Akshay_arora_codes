@@ -1,0 +1,144 @@
+{
+  "dimension_sets": [
+    {
+      "name": "Set1",
+      "level": "plant_level",
+      "values": [
+        "Plant A",
+        "Plant B",
+        "Plant C"
+      ],
+      "parent_set": null,
+      "child_sets": [
+        "Set2"
+      ]
+    },
+    {
+      "name": "Set2",
+      "level": "production_line_level",
+      "values": [
+        "Line 1",
+        "Line 2",
+        "Line 3",
+        "Line 4",
+        "Line 5"
+      ],
+      "parent_set": "Set1",
+      "child_sets": [
+        "Set3"
+      ]
+    },
+    {
+      "name": "Set3",
+      "level": "product_family_level",
+      "values": [
+        "Automotive",
+        "Aerospace",
+        "Consumer Goods"
+      ],
+      "parent_set": null,
+      "child_sets": [
+        "Set4"
+      ]
+    },
+    {
+      "name": "Set4",
+      "level": "product_level",
+      "values": [
+        "Engine Parts",
+        "Brake Systems",
+        "Avionics",
+        "Electronics",
+        "Appliances"
+      ],
+      "parent_set": "Set3",
+      "child_sets": null
+    }
+  ],
+  "kpis": [
+    {
+      "name": "production_volume",
+      "display_name": "Production Volume",
+      "unit": "units",
+      "direction": "higher_better",
+      "base_value": 10000.0
+    },
+    {
+      "name": "quality_score",
+      "display_name": "Quality Score",
+      "unit": "percentage",
+      "direction": "higher_better",
+      "base_value": 98.5
+    },
+    {
+      "name": "downtime_hours",
+      "display_name": "Downtime Hours",
+      "unit": "hours",
+      "direction": "lower_better",
+      "base_value": 24.0
+    },
+    {
+      "name": "energy_consumption",
+      "display_name": "Energy Consumption",
+      "unit": "kWh",
+      "direction": "lower_better",
+      "base_value": 5000.0
+    },
+    {
+      "name": "defect_rate",
+      "display_name": "Defect Rate",
+      "unit": "percentage",
+      "direction": "lower_better",
+      "base_value": 1.5
+    },
+    {
+      "name": "operational_efficiency",
+      "display_name": "Operational Efficiency",
+      "unit": "percentage",
+      "direction": "higher_better",
+      "base_value": 85.0
+    }
+  ],
+  "causal_relationships": [
+    {
+      "cause_kpi": "downtime_hours",
+      "effect_kpi": "production_volume",
+      "relationship_type": "inverse",
+      "strength": 0.7
+    },
+    {
+      "cause_kpi": "quality_score",
+      "effect_kpi": "defect_rate",
+      "relationship_type": "inverse",
+      "strength": 0.8
+    },
+    {
+      "cause_kpi": "energy_consumption",
+      "effect_kpi": "operational_efficiency",
+      "relationship_type": "inverse",
+      "strength": 0.6
+    },
+    {
+      "cause_kpi": "production_volume",
+      "effect_kpi": "operational_efficiency",
+      "relationship_type": "direct",
+      "strength": 0.5
+    },
+    {
+      "cause_kpi": "defect_rate",
+      "effect_kpi": "operational_efficiency",
+      "relationship_type": "inverse",
+      "strength": 0.9
+    }
+  ],
+  "time_periods": [
+    "2024-Jan",
+    "2024-Feb",
+    "2024-Mar",
+    "2024-Apr",
+    "2024-May",
+    "2024-Jun"
+  ],
+  "anomaly_threshold": 45.0,
+  "max_traversal_depth": 2
+}

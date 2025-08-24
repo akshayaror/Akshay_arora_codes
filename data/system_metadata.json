@@ -1,0 +1,206 @@
+{
+  "dimension_sets": [
+    {
+      "name": "Set1",
+      "dimensions": [
+        "country_level",
+        "state_level",
+        "city_level"
+      ],
+      "values": {
+        "country_level": [
+          "France",
+          "Germany"
+        ],
+        "state_level": [
+          "Bavaria",
+          "Berlin",
+          "Ile-de-France",
+          "Provence"
+        ],
+        "city_level": [
+          "Berlin",
+          "Marseille",
+          "Munich",
+          "Nuremberg",
+          "Paris"
+        ]
+      }
+    },
+    {
+      "name": "Set2",
+      "dimensions": [
+        "category_level",
+        "product_level"
+      ],
+      "values": {
+        "category_level": [
+          "Smartphone",
+          "Laptop"
+        ],
+        "product_level": [
+          "Galaxy",
+          "iPhone"
+        ]
+      }
+    }
+  ],
+  "hybrid_hierarchies": [
+    {
+      "name": "Country*Category",
+      "dimensions": [
+        "country_level",
+        "category_level"
+      ],
+      "parents": [
+        "country_level",
+        "category_level"
+      ],
+      "values": [
+        "Germany*Smartphone",
+        "Germany*Laptop",
+        "France*Smartphone",
+        "France*Laptop"
+      ]
+    },
+    {
+      "name": "Country*Product",
+      "dimensions": [
+        "country_level",
+        "product_level"
+      ],
+      "parents": [
+        "Country*Category"
+      ],
+      "values": [
+        "Germany*Galaxy",
+        "Germany*iPhone",
+        "France*Galaxy",
+        "France*iPhone"
+      ]
+    },
+    {
+      "name": "State*Product",
+      "dimensions": [
+        "state_level",
+        "product_level"
+      ],
+      "parents": [
+        "country_level",
+        "category_level",
+        "Country*Category"
+      ],
+      "values": [
+        "Bavaria*Galaxy",
+        "Bavaria*iPhone",
+        "Berlin*Galaxy",
+        "Berlin*iPhone",
+        "Ile-de-France*Galaxy",
+        "Ile-de-France*iPhone",
+        "Provence*Galaxy",
+        "Provence*iPhone"
+      ]
+    },
+    {
+      "name": "City*Product",
+      "dimensions": [
+        "city_level",
+        "product_level"
+      ],
+      "parents": [
+        "category_level",
+        "state_level",
+        "Country*State",
+        "State*Product"
+      ],
+      "values": [
+        "Berlin*Galaxy",
+        "Berlin*iPhone",
+        "Munich*Galaxy",
+        "Munich*iPhone",
+        "Nuremberg*Galaxy",
+        "Nuremberg*iPhone",
+        "Paris*Galaxy",
+        "Paris*iPhone",
+        "Marseille*Galaxy",
+        "Marseille*iPhone"
+      ]
+    }
+  ],
+  "kpis": [
+    {
+      "name": "num_customers",
+      "display_name": "Num Customers",
+      "unit": "count",
+      "direction": "higher_better",
+      "base_value": 100.0
+    },
+    {
+      "name": "arpu",
+      "display_name": "Arpu",
+      "unit": "currency",
+      "direction": "higher_better",
+      "base_value": 100.0
+    },
+    {
+      "name": "aov",
+      "display_name": "Aov",
+      "unit": "currency",
+      "direction": "higher_better",
+      "base_value": 200.0
+    },
+    {
+      "name": "num_orders",
+      "display_name": "Num Orders",
+      "unit": "count",
+      "direction": "higher_better",
+      "base_value": 50.0
+    },
+    {
+      "name": "total_revenue",
+      "display_name": "Total Revenue",
+      "unit": "currency",
+      "direction": "higher_better",
+      "base_value": 10000.0
+    }
+  ],
+  "causal_relationships": [
+    {
+      "cause_kpi": "num_customers",
+      "effect_kpi": "num_orders",
+      "relationship_type": "direct",
+      "strength": 0.8
+    },
+    {
+      "cause_kpi": "num_orders",
+      "effect_kpi": "total_revenue",
+      "relationship_type": "direct",
+      "strength": 0.9
+    },
+    {
+      "cause_kpi": "aov",
+      "effect_kpi": "total_revenue",
+      "relationship_type": "direct",
+      "strength": 0.7
+    },
+    {
+      "cause_kpi": "arpu",
+      "effect_kpi": "total_revenue",
+      "relationship_type": "direct",
+      "strength": 0.6
+    }
+  ],
+  "time_periods": [
+    "2024-01-01",
+    "2024-01-08",
+    "2024-01-15",
+    "2024-01-22",
+    "2024-01-29",
+    "2024-02-05",
+    "2024-02-12",
+    "2024-02-19",
+    "2024-02-26",
+    "2024-03-04"
+  ],
+  "max_traversal_depth": 2
+}

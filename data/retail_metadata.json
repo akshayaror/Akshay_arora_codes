@@ -1,0 +1,107 @@
+{
+  "dimension_sets": [
+    {
+      "name": "Set1",
+      "dimensions": [
+        "region_level",
+        "store_level"
+      ],
+      "values": {
+        "region_level": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "store_level": [
+          "Store A",
+          "Store B",
+          "Store C",
+          "Store D",
+          "Store E",
+          "Store F"
+        ]
+      }
+    },
+    {
+      "name": "Set2",
+      "dimensions": [
+        "department_level",
+        "product_level"
+      ],
+      "values": {
+        "department_level": [
+          "Electronics",
+          "Clothing",
+          "Home"
+        ],
+        "product_level": [
+          "TVs",
+          "Phones",
+          "Shirts",
+          "Pants",
+          "Furniture",
+          "Kitchen"
+        ]
+      }
+    }
+  ],
+  "kpis": [
+    {
+      "name": "foot_traffic",
+      "display_name": "Foot Traffic",
+      "unit": "count",
+      "direction": "higher_better",
+      "base_value": 500.0
+    },
+    {
+      "name": "sales_volume",
+      "display_name": "Sales Volume",
+      "unit": "units",
+      "direction": "higher_better",
+      "base_value": 100.0
+    },
+    {
+      "name": "revenue",
+      "display_name": "Revenue",
+      "unit": "currency",
+      "direction": "higher_better",
+      "base_value": 10000.0
+    },
+    {
+      "name": "profit_margin",
+      "display_name": "Profit Margin",
+      "unit": "percentage",
+      "direction": "higher_better",
+      "base_value": 25.0
+    }
+  ],
+  "causal_relationships": [
+    {
+      "cause_kpi": "foot_traffic",
+      "effect_kpi": "sales_volume",
+      "relationship_type": "direct",
+      "strength": 0.7
+    },
+    {
+      "cause_kpi": "sales_volume",
+      "effect_kpi": "revenue",
+      "relationship_type": "direct",
+      "strength": 0.9
+    },
+    {
+      "cause_kpi": "revenue",
+      "effect_kpi": "profit_margin",
+      "relationship_type": "direct",
+      "strength": 0.6
+    }
+  ],
+  "time_periods": [
+    "2024-Jan",
+    "2024-Feb",
+    "2024-Mar",
+    "2024-Apr"
+  ],
+  "anomaly_threshold": 50.0,
+  "max_traversal_depth": 2
+}

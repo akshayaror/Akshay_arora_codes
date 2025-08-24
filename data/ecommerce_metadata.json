@@ -1,0 +1,165 @@
+{
+  "dimension_sets": [
+    {
+      "name": "Set1",
+      "level": "region_level",
+      "values": [
+        "North America",
+        "Europe",
+        "Asia Pacific"
+      ],
+      "parent_set": null,
+      "child_sets": [
+        "Set2"
+      ]
+    },
+    {
+      "name": "Set2",
+      "level": "country_level",
+      "values": [
+        "USA",
+        "Canada",
+        "Germany",
+        "France",
+        "UK",
+        "Japan",
+        "China"
+      ],
+      "parent_set": "Set1",
+      "child_sets": [
+        "Set3"
+      ]
+    },
+    {
+      "name": "Set3",
+      "level": "state_level",
+      "values": [
+        "California",
+        "Texas",
+        "New York",
+        "Ontario",
+        "Quebec",
+        "Bavaria",
+        "\u00cele-de-France",
+        "England",
+        "Tokyo",
+        "Beijing"
+      ],
+      "parent_set": "Set2",
+      "child_sets": [
+        "Set4"
+      ]
+    },
+    {
+      "name": "Set4",
+      "level": "category_level",
+      "values": [
+        "Electronics",
+        "Clothing",
+        "Home & Garden"
+      ],
+      "parent_set": null,
+      "child_sets": [
+        "Set5"
+      ]
+    },
+    {
+      "name": "Set5",
+      "level": "product_level",
+      "values": [
+        "Smartphones",
+        "Laptops",
+        "T-Shirts",
+        "Jeans",
+        "Furniture",
+        "Kitchen Appliances"
+      ],
+      "parent_set": "Set4",
+      "child_sets": null
+    }
+  ],
+  "kpis": [
+    {
+      "name": "website_visitors",
+      "display_name": "Website Visitors",
+      "unit": "count",
+      "direction": "higher_better",
+      "base_value": 10000.0
+    },
+    {
+      "name": "conversion_rate",
+      "display_name": "Conversion Rate",
+      "unit": "percentage",
+      "direction": "higher_better",
+      "base_value": 3.5
+    },
+    {
+      "name": "avg_order_value",
+      "display_name": "Average Order Value",
+      "unit": "currency",
+      "direction": "higher_better",
+      "base_value": 85.0
+    },
+    {
+      "name": "customer_satisfaction",
+      "display_name": "Customer Satisfaction",
+      "unit": "score",
+      "direction": "higher_better",
+      "base_value": 4.2
+    },
+    {
+      "name": "return_rate",
+      "display_name": "Return Rate",
+      "unit": "percentage",
+      "direction": "lower_better",
+      "base_value": 8.0
+    },
+    {
+      "name": "total_revenue",
+      "display_name": "Total Revenue",
+      "unit": "currency",
+      "direction": "higher_better",
+      "base_value": 850000.0
+    }
+  ],
+  "causal_relationships": [
+    {
+      "cause_kpi": "website_visitors",
+      "effect_kpi": "conversion_rate",
+      "relationship_type": "correlated",
+      "strength": 0.6
+    },
+    {
+      "cause_kpi": "conversion_rate",
+      "effect_kpi": "total_revenue",
+      "relationship_type": "direct",
+      "strength": 0.8
+    },
+    {
+      "cause_kpi": "avg_order_value",
+      "effect_kpi": "total_revenue",
+      "relationship_type": "direct",
+      "strength": 0.7
+    },
+    {
+      "cause_kpi": "customer_satisfaction",
+      "effect_kpi": "return_rate",
+      "relationship_type": "inverse",
+      "strength": 0.5
+    },
+    {
+      "cause_kpi": "return_rate",
+      "effect_kpi": "total_revenue",
+      "relationship_type": "inverse",
+      "strength": 0.4
+    }
+  ],
+  "time_periods": [
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4"
+  ],
+  "anomaly_threshold": 60.0,
+  "max_traversal_depth": 3
+}

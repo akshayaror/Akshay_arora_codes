@@ -1,0 +1,6996 @@
+{
+  "vertices": [
+    {
+      "id": "num_customers_country_level_germany",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "country_level",
+        "value": "Germany",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          1091.5582773476115,
+          838.692385577033,
+          1041.1202588702333,
+          1000.4571790493897,
+          826.9178366262771
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_country_level_france",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "country_level",
+        "value": "France",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          1196.4724333281144,
+          972.6141607364817,
+          925.1171426320857,
+          997.2176794792739,
+          878.0469131114784
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_country_level_italy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "country_level",
+        "value": "Italy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          869.3146565796844,
+          1061.2802874676183,
+          1166.9700924998353,
+          872.9370764765392,
+          848.0687898580669
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_berlin",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Berlin",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          353.30588196576804,
+          245.63574627871296,
+          313.8808623403624,
+          324.7553658886562,
+          277.9415362264407
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_bavaria",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Bavaria",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          283.7588035343513,
+          335.7188503580616,
+          277.0304988611152,
+          245.76857482306238,
+          310.87581390985076
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_hamburg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Hamburg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          327.48329234375177,
+          272.92620180442884,
+          318.1205072430271,
+          248.78913194214348,
+          246.0397184169011
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_paris",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Paris",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          324.3524447183028,
+          324.8003318524539,
+          333.81133942989504,
+          314.9734554279135,
+          292.22827116274283
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_lyon",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Lyon",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          311.87864512349284,
+          285.0152380980241,
+          247.7769848942963,
+          259.56218113848684,
+          241.8824332688789
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_marseille",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Marseille",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          319.1731296410902,
+          293.0270715355671,
+          315.3371717980505,
+          350.86687980123185,
+          342.23674809267527
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_rome",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Rome",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          281.36448193123385,
+          352.0996044437454,
+          280.3321373709033,
+          332.4565920020917,
+          342.08740973910886
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_milan",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Milan",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          310.92620575222224,
+          306.9763734215264,
+          273.30658296499354,
+          317.3189428372441,
+          292.2613644657235
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_state_level_naples",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "state_level",
+        "value": "Naples",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          264.5621062688635,
+          288.00976879523034,
+          329.1568025070677,
+          251.62962206437035,
+          359.2130110607493
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_berlin_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Berlin City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          81.42221834852768,
+          104.97926978495862,
+          99.76664635070237,
+          86.79180632524317,
+          111.82879350820494
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_munich",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Munich",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          105.26026732952435,
+          101.23393993573411,
+          118.40232904314033,
+          104.62160745124352,
+          93.82802700550592
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_nuremberg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Nuremberg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          86.42445740181603,
+          91.25842838292928,
+          94.01555558553683,
+          91.75242875393022,
+          102.7017301954446
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_hamburg_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Hamburg City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          81.88447956069324,
+          93.86574045889226,
+          102.30086296274297,
+          95.19244433829336,
+          88.97149638083252
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_paris_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Paris City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          81.94947933273572,
+          113.1824608488117,
+          86.44851596526765,
+          116.04334424338253,
+          108.24409055299542
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_lyon_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Lyon City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          98.04614897960087,
+          94.41959064971851,
+          90.93991318180082,
+          87.35187968515484,
+          95.19943931845604
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_marseille_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Marseille City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          98.98417768592377,
+          104.48378871680721,
+          102.89909899682495,
+          107.10584082949933,
+          115.3793334345838
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_rome_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Rome City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          93.47613228601023,
+          108.53623342626781,
+          80.8674922472862,
+          83.31432054962292,
+          84.37832961361616
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_milan_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Milan City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          83.6758706770554,
+          83.58798550986,
+          100.09273542004256,
+          91.46962189505197,
+          90.30366609788017
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_city_level_naples_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "city_level",
+        "value": "Naples City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          116.45877420693411,
+          117.48900104043203,
+          83.27891600911654,
+          113.56190858958526,
+          113.08367384850591
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_category_level_smartphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "category_level",
+        "value": "Smartphone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          537.8656162361399,
+          420.59561557358296,
+          433.1950085927905,
+          590.2655972188719,
+          444.70406741317373
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_category_level_laptop",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "category_level",
+        "value": "Laptop",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          458.0294178758229,
+          457.7513527355645,
+          547.7362891835011,
+          512.3123422378886,
+          569.1105105450032
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_category_level_tablet",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "category_level",
+        "value": "Tablet",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          551.281199498393,
+          499.8753219700082,
+          549.5603926904371,
+          571.0082067687184,
+          594.2359803071602
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_iphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "iPhone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          175.97882225947853,
+          220.57216991783014,
+          170.77210144602057,
+          195.12760421740873,
+          229.0274647919833
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_galaxy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "Galaxy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          221.47476001900458,
+          170.17118364547898,
+          222.72805584631152,
+          237.9792206208789,
+          188.648234424269
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_pixel",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "Pixel",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          214.1570465981217,
+          199.6201979177274,
+          195.05524724330294,
+          202.16264738636528,
+          162.22484651900416
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_macbook",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "MacBook",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          219.38864384340587,
+          232.93241755469768,
+          160.492357995512,
+          190.23920527980795,
+          170.36142433387656
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_thinkpad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "ThinkPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          234.78386595896183,
+          197.90368730877609,
+          226.67097592617688,
+          237.86255269900244,
+          171.33638882275537
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_dell",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "Dell",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          185.20559615347378,
+          220.4980619254231,
+          239.91888931807154,
+          193.63468496238988,
+          236.38283254189741
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_ipad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "iPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          223.0987037873407,
+          229.60694347198748,
+          182.346533884428,
+          231.89245647234475,
+          223.63998351852476
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_galaxy_tab",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "Galaxy Tab",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          185.71687423916245,
+          203.2723550429175,
+          219.02405280880535,
+          231.2916996838675,
+          231.11906102253613
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_customers_product_level_surface",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_customers",
+        "level": "product_level",
+        "value": "Surface",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          170.06489082330978,
+          171.10986278590372,
+          170.54207176209738,
+          223.82726208662024,
+          221.34910219188413
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_country_level_germany",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "country_level",
+        "value": "Germany",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          688.6296706676733,
+          896.8283094551111,
+          784.5495237225401,
+          732.6922853391003,
+          708.7784558979001
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_country_level_france",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "country_level",
+        "value": "France",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          721.6359381642274,
+          803.136101528399,
+          712.9023595077024,
+          943.9653061925557,
+          904.5232161938618
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_country_level_italy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "country_level",
+        "value": "Italy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          925.051692435104,
+          741.7993425996403,
+          837.0186492216811,
+          948.4947321426292,
+          670.5810009496046
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_berlin",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Berlin",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          264.1572918024004,
+          241.65536658901536,
+          258.519592190583,
+          276.84313919270994,
+          212.1399608840507
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_bavaria",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Bavaria",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          278.61606307435903,
+          259.1699315323178,
+          273.5988944957832,
+          195.48024133216867,
+          285.55287092117857
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_hamburg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Hamburg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          283.9916624783857,
+          194.3339522702905,
+          204.08667954158463,
+          257.2408160398865,
+          233.23636369056263
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_paris",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Paris",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          280.1150784003135,
+          215.46626115275163,
+          199.95158522892373,
+          269.6694896133473,
+          220.19079093633755
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_lyon",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Lyon",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          276.60087121994104,
+          259.50918111633564,
+          282.88280272502624,
+          253.9850704716183,
+          251.8172359263065
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_marseille",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Marseille",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          269.8812215347434,
+          275.4083405642157,
+          267.47107417578036,
+          237.88034205555232,
+          276.6078422479419
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_rome",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Rome",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          223.77979776636067,
+          274.920484327667,
+          197.08398890590715,
+          261.02467021501,
+          284.56105655556354
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_milan",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Milan",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          287.7329421501711,
+          255.40418937073522,
+          273.15259512106024,
+          270.1514055197072,
+          224.44521441744132
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_state_level_naples",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "state_level",
+        "value": "Naples",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          273.33710823994574,
+          233.0903632096505,
+          201.9444325844298,
+          205.23706899487067,
+          251.91336166242476
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_berlin_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Berlin City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          81.22897738853536,
+          92.88373545211927,
+          89.74930690153525,
+          64.50332539980894,
+          82.82443081408273
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_munich",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Munich",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          85.34152428789429,
+          86.75791362164284,
+          94.77747182322435,
+          69.42200272006855,
+          83.78160847554338
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_nuremberg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Nuremberg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          90.49230873448018,
+          83.7062584722106,
+          93.0693002941939,
+          69.1715820428981,
+          86.22696411841325
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_hamburg_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Hamburg City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          91.35339420462104,
+          85.23689888838899,
+          92.63335557688953,
+          89.15938979414149,
+          85.007746399004
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_paris_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Paris City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          64.74528982705598,
+          94.06982683539752,
+          87.45782768777264,
+          91.22410863263849,
+          91.80595043484664
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_lyon_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Lyon City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          87.89006827627516,
+          82.78955097298508,
+          84.67753378609405,
+          76.44862219711581,
+          65.31029497141031
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_marseille_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Marseille City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          80.94235830472132,
+          75.06343226483482,
+          72.88723456150036,
+          76.41019311867014,
+          87.83604520904235
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_rome_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Rome City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          70.46012422934413,
+          67.73404395658088,
+          76.96912167424375,
+          94.56682443949553,
+          82.78754964131289
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_milan_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Milan City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          83.11873551704808,
+          91.84671546923973,
+          65.6832158694654,
+          75.21772057422336,
+          76.69569090602322
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_city_level_naples_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "city_level",
+        "value": "Naples City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          94.09937106384928,
+          95.8555540694438,
+          95.32616452461735,
+          77.6812986730643,
+          73.02848352865135
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_category_level_smartphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "category_level",
+        "value": "Smartphone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          328.08629144513606,
+          407.28800249539177,
+          401.1886111279518,
+          476.5790733230443,
+          440.7498471713067
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_category_level_laptop",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "category_level",
+        "value": "Laptop",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          477.8520581072023,
+          475.8439443048235,
+          322.86157433459647,
+          329.9369048498645,
+          390.8268269405331
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_category_level_tablet",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "category_level",
+        "value": "Tablet",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          345.85737060903006,
+          463.95365714734425,
+          463.9210266076165,
+          387.75891541506536,
+          324.52731612687626
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_iphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "iPhone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          185.6031481757611,
+          180.44681609469188,
+          169.9289140438836,
+          144.27090934546695,
+          156.800004956772
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_galaxy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "Galaxy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          164.6993436014259,
+          187.53835643388882,
+          147.32256153656715,
+          147.34052084317005,
+          157.3427337234045
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_pixel",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "Pixel",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          170.7692938175974,
+          187.66649366170577,
+          165.74263768783,
+          152.91585024522314,
+          135.27774668401466
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_macbook",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "MacBook",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          138.03432509121248,
+          174.67912352071235,
+          171.3286213507319,
+          182.4269915610322,
+          150.93247361968307
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_thinkpad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "ThinkPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          151.11518888466384,
+          161.80581393426485,
+          175.7632652325842,
+          173.9346046756272,
+          141.35030945374953
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_dell",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "Dell",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          168.8941281517922,
+          130.68033817926715,
+          163.2986021141626,
+          128.4043713742308,
+          167.29134658423385
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_ipad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "iPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          161.8524601337532,
+          155.14411321236463,
+          135.3119961502546,
+          154.22072675514542,
+          132.54753991271136
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_galaxy_tab",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "Galaxy Tab",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          181.1591990513731,
+          185.55647237256622,
+          132.37324012837618,
+          131.92178363500082,
+          150.94975204139268
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "num_orders_product_level_surface",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "num_orders",
+        "level": "product_level",
+        "value": "Surface",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          150.8691897156945,
+          166.58706031152892,
+          158.86901465064898,
+          186.33298817535035,
+          155.92523518338876
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_country_level_germany",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "country_level",
+        "value": "Germany",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          43897.55289230439,
+          42637.44922050025,
+          49294.05512030124,
+          59407.676197099565,
+          59807.727089974964
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_country_level_france",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "country_level",
+        "value": "France",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          45453.48828496728,
+          54050.64439955757,
+          52478.59679283585,
+          45050.6861654336,
+          41660.38573553245
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_country_level_italy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "country_level",
+        "value": "Italy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          55579.230119855136,
+          42025.19787661521,
+          56638.777068351206,
+          56628.003384091855,
+          53883.82544896847
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_berlin",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Berlin",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          14207.049280171837,
+          13903.153000827147,
+          16056.549531631423,
+          12301.8069301727,
+          15107.885976168262
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_bavaria",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Bavaria",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          12325.581930437473,
+          16205.984701382531,
+          17823.007656917172,
+          16248.867241859241,
+          12706.818533177178
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_hamburg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Hamburg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          17637.89844774385,
+          15995.979938801102,
+          14235.213618265714,
+          12540.04310044173,
+          15981.552767231813
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_paris",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Paris",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          12482.519002335273,
+          13908.512059353186,
+          13211.360369831445,
+          12714.12191408428,
+          13269.72320564173
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_lyon",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Lyon",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          16513.508300562637,
+          12185.960230120176,
+          17345.33323392988,
+          16468.201298744476,
+          16340.863360036035
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_marseille",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Marseille",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          13933.576244739645,
+          16190.444510322579,
+          15255.173149341947,
+          14681.653462330276,
+          15475.659791793923
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_rome",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Rome",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          13135.102084934568,
+          13400.8971926554,
+          12082.977572003458,
+          14529.936957869983,
+          15015.804121532412
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_milan",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Milan",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          17167.44292188333,
+          12464.300516898642,
+          12494.336093162086,
+          15216.35918291872,
+          17589.53694580683
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_state_level_naples",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "state_level",
+        "value": "Naples",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          16594.334357400443,
+          16238.494313010407,
+          17149.12477618661,
+          12627.349970704472,
+          15825.864874019404
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_berlin_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Berlin City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          5513.205813078126,
+          4379.677746541479,
+          4726.887848829221,
+          4440.6082840291165,
+          5850.556787149458
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_munich",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Munich",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          5221.717961364049,
+          4156.99919919674,
+          4316.756204368332,
+          4984.886471925488,
+          5420.407561478681
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_nuremberg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Nuremberg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          4865.213107028292,
+          5990.480110947172,
+          4988.862940680301,
+          4539.296939718991,
+          4184.308242298495
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_hamburg_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Hamburg City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          4186.710675329174,
+          5568.154985617792,
+          5668.485296252297,
+          4268.991649611056,
+          5925.4086216624755
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_paris_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Paris City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          4076.935378175806,
+          5587.000400407741,
+          4879.522143759069,
+          4026.7876951945655,
+          5477.321781457659
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_lyon_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Lyon City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          5029.654887509668,
+          5947.969104288772,
+          5910.137717977224,
+          4676.362474722357,
+          4863.047221358774
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_marseille_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Marseille City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          5640.7724841583,
+          4470.538453778512,
+          5015.253870961031,
+          5323.356626613411,
+          4973.358818014632
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_rome_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Rome City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          4145.64137397121,
+          5211.567184669244,
+          5493.570181630994,
+          4829.342767207873,
+          5689.825025661738
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_milan_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Milan City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          4292.006000088411,
+          4821.9763351228585,
+          4306.844736689477,
+          5245.971593215088,
+          4712.827710649191
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_city_level_naples_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "city_level",
+        "value": "Naples City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          5398.566384924972,
+          5134.248872256493,
+          5014.588860955176,
+          4470.884989273756,
+          5447.797988043546
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_category_level_smartphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "category_level",
+        "value": "Smartphone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          28274.38281810606,
+          22385.602152933905,
+          22820.68132756828,
+          28204.507049265365,
+          26732.68737066275
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_category_level_laptop",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "category_level",
+        "value": "Laptop",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          24942.557154129063,
+          29419.409809151308,
+          27403.728964060487,
+          23711.87791914676,
+          26582.62668686179
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_category_level_tablet",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "category_level",
+        "value": "Tablet",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          28948.44014463245,
+          22066.8645664043,
+          25951.169908519656,
+          27880.889657995987,
+          20356.439583941923
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_iphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "iPhone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          8793.888021722807,
+          9270.580271716788,
+          11212.641786266928,
+          11677.040321198983,
+          8786.34695160412
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_galaxy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "Galaxy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          8142.51982561934,
+          9116.094443645286,
+          8083.6555979709265,
+          8418.470339817877,
+          9642.969019377828
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_pixel",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "Pixel",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          8291.793885521496,
+          9621.758780963502,
+          10044.07845499663,
+          10032.339253187733,
+          10137.400200519853
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_macbook",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "MacBook",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          8653.08238338819,
+          9615.784649664356,
+          8226.719241480483,
+          11694.558679767657,
+          9136.38501373051
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_thinkpad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "ThinkPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          10468.762122274831,
+          9004.7492064012,
+          11515.269488802916,
+          8247.20888212547,
+          9194.11234349229
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_dell",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "Dell",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          11131.787130647568,
+          11567.692567137594,
+          8529.054161971064,
+          10445.052528167884,
+          8465.00439276211
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_ipad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "iPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          8304.491879988202,
+          10918.948516155395,
+          10916.852641549622,
+          8390.663090422238,
+          9407.835318971243
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_galaxy_tab",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "Galaxy Tab",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          11134.194143401646,
+          10590.776687467529,
+          9518.923104845711,
+          11564.516241325637,
+          9409.85578541565
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_product_level_surface",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "total_revenue",
+        "level": "product_level",
+        "value": "Surface",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          10890.937007775101,
+          8723.207646422326,
+          8784.539840463467,
+          8527.075720174362,
+          11634.370401121838
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_country_level_germany",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "country_level",
+        "value": "Germany",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          59.56454802745254,
+          57.43996602141659,
+          63.84319010350312,
+          59.6219359989022,
+          65.68883323832695
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_country_level_france",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "country_level",
+        "value": "France",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          64.96321992362853,
+          62.95630624032257,
+          71.04292960957078,
+          60.98043630060991,
+          59.0964782964489
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_country_level_italy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "country_level",
+        "value": "Italy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          70.44888887147006,
+          60.18141872055116,
+          55.829366983800064,
+          70.804641931788,
+          69.04825880686839
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_berlin",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Berlin",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          58.6573808775643,
+          51.17742578503715,
+          56.31106388477005,
+          52.96246136467247,
+          55.08848203231553
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_bavaria",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Bavaria",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          59.429868020981395,
+          51.378018175847565,
+          53.42178040265415,
+          71.9120172394906,
+          70.37926286760491
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_hamburg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Hamburg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          50.03937864507795,
+          59.029782189558844,
+          65.04662103037407,
+          50.65574620344216,
+          58.318543099056164
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_paris",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Paris",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          57.53001387356722,
+          63.420619052938385,
+          72.98295345234102,
+          62.826740029141185,
+          70.03388309339026
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_lyon",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Lyon",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          68.42295756547934,
+          52.1573845108793,
+          74.25442525229403,
+          65.5991820351622,
+          67.52054454479642
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_marseille",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Marseille",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          62.4248905445092,
+          51.14801563000129,
+          52.48519777484664,
+          66.50649135413829,
+          62.98575346048047
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_rome",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Rome",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          64.62483097474707,
+          65.06531263593438,
+          65.64017223071787,
+          56.93767656478252,
+          51.07142208003979
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_milan",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Milan",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          57.47350591803018,
+          69.14293230820934,
+          53.558648870627444,
+          69.42017909783648,
+          59.481767926809965
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_state_level_naples",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "state_level",
+        "value": "Naples",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          70.31128738153006,
+          59.32440223955936,
+          60.057920272273044,
+          73.9721266108667,
+          50.4191299728947
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_berlin_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Berlin City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          68.45040845013234,
+          58.638033256352315,
+          72.30954025983779,
+          50.19128216181701,
+          63.02533040208359
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_munich",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Munich",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          55.02772140053414,
+          52.17320035908275,
+          58.098404136547394,
+          54.869300007597914,
+          63.80068924947964
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_nuremberg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Nuremberg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          52.496647589466875,
+          55.59051795994319,
+          54.5569355014832,
+          70.97437623909741,
+          54.146987907743124
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_hamburg_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Hamburg City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          54.32961396671306,
+          57.11375844715174,
+          59.37014401248683,
+          69.84879613499652,
+          62.318196532811086
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_paris_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Paris City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          61.406024778036084,
+          65.97871679711282,
+          53.5087500890897,
+          60.98826104964291,
+          54.682542555093555
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_lyon_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Lyon City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          64.4578031252214,
+          73.76638731093895,
+          69.69352170420707,
+          71.90752951663632,
+          55.71324785442717
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_marseille_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Marseille City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          54.74446729087389,
+          65.69222522777125,
+          55.97010735856608,
+          67.93376612236284,
+          53.30483275191352
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_rome_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Rome City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          74.78815290094471,
+          62.86916899588092,
+          71.33389741884534,
+          51.59837848446657,
+          65.9643902255024
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_milan_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Milan City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          68.69959819600183,
+          58.41354313614477,
+          61.016055825927396,
+          61.04113682053363,
+          54.41639104961899
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_city_level_naples_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "city_level",
+        "value": "Naples City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          73.8510344738029,
+          54.82905310403023,
+          52.899861963743035,
+          57.49547448945518,
+          59.13112554658289
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_category_level_smartphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "category_level",
+        "value": "Smartphone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          57.372654884293304,
+          65.11687673227334,
+          50.11486374858673,
+          67.64377579328027,
+          66.20164718907401
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_category_level_laptop",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "category_level",
+        "value": "Laptop",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          72.69467998090248,
+          67.304273674986,
+          74.817328909444,
+          72.58594592671615,
+          59.60909439516046
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_category_level_tablet",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "category_level",
+        "value": "Tablet",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          62.33276595396467,
+          66.01175451172162,
+          56.60685884089,
+          56.36020028354074,
+          59.01555532047867
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_iphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "iPhone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          59.048487918016704,
+          61.954406467635565,
+          51.277602625462535,
+          64.17746108188122,
+          62.69629077521431
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_galaxy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "Galaxy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          58.95567664314948,
+          58.41417992180994,
+          52.27355089713811,
+          52.54760154912723,
+          71.72227829198116
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_pixel",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "Pixel",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          70.36489556142598,
+          69.35569479215289,
+          57.74763716672053,
+          53.56554594417283,
+          64.81526624180668
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_macbook",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "MacBook",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          60.819533686685176,
+          73.03004846137299,
+          57.98828003278399,
+          71.32835331090212,
+          58.573341380159306
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_thinkpad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "ThinkPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          65.94082585875583,
+          51.35209801441493,
+          64.63279384245783,
+          72.47390228374194,
+          74.79048192248119
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_dell",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "Dell",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          66.70396205915742,
+          68.2539956562223,
+          61.15937404200503,
+          51.46723604631226,
+          72.71726227759713
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_ipad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "iPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          73.423698986331,
+          67.88701549820172,
+          68.41760185546374,
+          51.49828840834337,
+          53.91146111983397
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_galaxy_tab",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "Galaxy Tab",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          71.38081342798502,
+          57.591752488950725,
+          52.80602003813977,
+          55.82169265755852,
+          55.669763927270694
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "arpu_product_level_surface",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "arpu",
+        "level": "product_level",
+        "value": "Surface",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          72.12609750090984,
+          53.417683717172814,
+          64.47976616862269,
+          62.77941812286854,
+          69.90198188419122
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_country_level_germany",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "country_level",
+        "value": "Germany",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          72.72144017756959,
+          59.6350444250161,
+          72.34101539930103,
+          70.00391162639593,
+          58.46793670189286
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_country_level_france",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "country_level",
+        "value": "France",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          56.62844838634733,
+          54.74860662064912,
+          60.42502600135124,
+          55.332902887595,
+          55.12009281037189
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_country_level_italy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "country_level",
+        "value": "Italy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          72.20578438823337,
+          55.7073538054998,
+          70.68342569992016,
+          56.78095414309032,
+          62.00758992338062
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_berlin",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Berlin",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          61.06436571652154,
+          73.23292141729966,
+          58.47653745915055,
+          74.53472146309207,
+          65.50754414870583
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_bavaria",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Bavaria",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          71.93392536335752,
+          53.84612274890138,
+          56.2692402237556,
+          70.0042776193973,
+          68.72936605167948
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_hamburg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Hamburg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          56.56908132231771,
+          61.72737039650495,
+          50.962837346849604,
+          64.8825019277341,
+          52.340550656627755
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_paris",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Paris",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          61.43040937588062,
+          71.55149741756124,
+          72.74916990800747,
+          73.49531392093877,
+          60.51073823739118
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_lyon",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Lyon",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          62.81865771949746,
+          71.36925832391519,
+          73.66089925308303,
+          53.90786099866759,
+          63.36291585276425
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_marseille",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Marseille",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          64.55533003241341,
+          74.22375496669432,
+          58.48094628158382,
+          71.98597853966248,
+          57.193245974094104
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_rome",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Rome",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          59.34176843785903,
+          54.848982493515884,
+          65.68787274331551,
+          57.767073721965616,
+          65.33042760681646
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_milan",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Milan",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          71.91669366277358,
+          57.10053536793827,
+          74.9767474289967,
+          71.22729722285878,
+          55.38008840393751
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_state_level_naples",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "state_level",
+        "value": "Naples",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          69.13409434310847,
+          50.38917625261855,
+          54.280029486183565,
+          50.060621620942406,
+          53.66145379385746
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_berlin_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Berlin City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          50.549034660111964,
+          74.07405807414801,
+          68.36552661150763,
+          61.7884315244383,
+          62.601117198631734
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_munich",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Munich",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          54.25593840377924,
+          60.76859632380198,
+          64.47157013289723,
+          68.17414607331845,
+          69.68442706091663
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_nuremberg",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Nuremberg",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          71.37832255074149,
+          61.484533201589564,
+          74.02113372201384,
+          58.68483308012746,
+          62.0015222984883
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_hamburg_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Hamburg City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          53.823611883684016,
+          51.76039422403818,
+          59.55179706869451,
+          53.56225189400332,
+          52.026177528759995
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_paris_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Paris City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          62.188041654400436,
+          59.223673640805536,
+          70.5013827410796,
+          50.48439666591277,
+          56.73475075201501
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_lyon_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Lyon City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          72.24888292966148,
+          55.011702712742235,
+          56.40630689165873,
+          74.68095321430901,
+          69.09809567498638
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_marseille_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Marseille City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          66.521425322643,
+          68.75325125055241,
+          73.23686306186934,
+          72.4453336930779,
+          66.621978329184
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_rome_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Rome City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          71.1794760421931,
+          72.68243863269863,
+          62.101322194109436,
+          70.71011247587725,
+          59.47647461007949
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_milan_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Milan City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          54.089715167861264,
+          73.22658550550429,
+          69.931410911723,
+          66.1481340901328,
+          52.874774542075265
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_city_level_naples_city",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "city_level",
+        "value": "Naples City",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          72.43154620595433,
+          54.348244099027525,
+          66.08098552730816,
+          50.60709264860987,
+          62.373490720769134
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_category_level_smartphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "category_level",
+        "value": "Smartphone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          55.1515444614144,
+          51.666920438517124,
+          57.86178476635395,
+          66.31686095438045,
+          70.45299641556026
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_category_level_laptop",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "category_level",
+        "value": "Laptop",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          68.18344871926804,
+          51.65230805656763,
+          62.10552672292896,
+          62.482186869002376,
+          56.0468363272856
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_category_level_tablet",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "category_level",
+        "value": "Tablet",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          68.36885275660373,
+          73.55538949721279,
+          57.94605704052557,
+          60.51182678613512,
+          67.85028464403958
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_iphone",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "iPhone",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          71.39021929922072,
+          64.75401625914073,
+          60.967805514095296,
+          63.30236004372495,
+          53.923214913787305
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_galaxy",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "Galaxy",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          51.23694709420993,
+          63.226609030484255,
+          53.51187494811622,
+          68.98932015540122,
+          64.71624396295596
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_pixel",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "Pixel",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          71.75618643427569,
+          52.566459775140665,
+          60.36898253438824,
+          63.80034368865409,
+          52.71957020544869
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_macbook",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "MacBook",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          71.83128618103159,
+          61.66874409812988,
+          66.32772816850745,
+          55.76919865605285,
+          53.72734019921105
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_thinkpad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "ThinkPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          69.70675534214924,
+          50.665939724561916,
+          65.84083480721165,
+          67.4703552340109,
+          70.0026991235615
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_dell",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "Dell",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          51.66716571471127,
+          57.722336182338786,
+          73.44111180417154,
+          70.2374261779287,
+          61.90029845164866
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_ipad",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "iPad",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          58.83986782980178,
+          71.67787870675178,
+          71.40473174903546,
+          65.49042690128982,
+          68.4287247290705
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_galaxy_tab",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "Galaxy Tab",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          70.06425567086009,
+          66.1717660742778,
+          58.96758516012289,
+          73.28559114582129,
+          70.7599761244627
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aov_product_level_surface",
+      "label": "kpi_node",
+      "properties": {
+        "kpi": "aov",
+        "level": "product_level",
+        "value": "Surface",
+        "time": [
+          "2024-01-01",
+          "2024-01-08",
+          "2024-01-15",
+          "2024-01-22",
+          "2024-01-29"
+        ],
+        "kpi_value": [
+          67.08061701847062,
+          56.392453157430424,
+          61.13296144878705,
+          60.29648770615344,
+          52.16991599974464
+        ],
+        "anomaly": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "outV": "num_customers_country_level_germany",
+      "inV": "num_orders_country_level_germany",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_germany",
+      "inV": "total_revenue_country_level_germany",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_country_level_germany",
+      "inV": "total_revenue_country_level_germany",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_germany",
+      "inV": "arpu_country_level_germany",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_germany",
+      "inV": "arpu_country_level_germany",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_germany",
+      "inV": "aov_country_level_germany",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_germany",
+      "inV": "aov_country_level_germany",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_france",
+      "inV": "num_orders_country_level_france",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_france",
+      "inV": "total_revenue_country_level_france",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_country_level_france",
+      "inV": "total_revenue_country_level_france",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_france",
+      "inV": "arpu_country_level_france",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_france",
+      "inV": "arpu_country_level_france",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_france",
+      "inV": "aov_country_level_france",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_france",
+      "inV": "aov_country_level_france",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_italy",
+      "inV": "num_orders_country_level_italy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_italy",
+      "inV": "total_revenue_country_level_italy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_country_level_italy",
+      "inV": "total_revenue_country_level_italy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_italy",
+      "inV": "arpu_country_level_italy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_italy",
+      "inV": "arpu_country_level_italy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_italy",
+      "inV": "aov_country_level_italy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_italy",
+      "inV": "aov_country_level_italy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_berlin",
+      "inV": "num_orders_state_level_berlin",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_berlin",
+      "inV": "total_revenue_state_level_berlin",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_berlin",
+      "inV": "total_revenue_state_level_berlin",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_berlin",
+      "inV": "arpu_state_level_berlin",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_berlin",
+      "inV": "arpu_state_level_berlin",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_berlin",
+      "inV": "aov_state_level_berlin",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_berlin",
+      "inV": "aov_state_level_berlin",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_bavaria",
+      "inV": "num_orders_state_level_bavaria",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_bavaria",
+      "inV": "total_revenue_state_level_bavaria",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_bavaria",
+      "inV": "total_revenue_state_level_bavaria",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_bavaria",
+      "inV": "arpu_state_level_bavaria",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_bavaria",
+      "inV": "arpu_state_level_bavaria",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_bavaria",
+      "inV": "aov_state_level_bavaria",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_bavaria",
+      "inV": "aov_state_level_bavaria",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_hamburg",
+      "inV": "num_orders_state_level_hamburg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_hamburg",
+      "inV": "total_revenue_state_level_hamburg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_hamburg",
+      "inV": "total_revenue_state_level_hamburg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_hamburg",
+      "inV": "arpu_state_level_hamburg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_hamburg",
+      "inV": "arpu_state_level_hamburg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_hamburg",
+      "inV": "aov_state_level_hamburg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_hamburg",
+      "inV": "aov_state_level_hamburg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_paris",
+      "inV": "num_orders_state_level_paris",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_paris",
+      "inV": "total_revenue_state_level_paris",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_paris",
+      "inV": "total_revenue_state_level_paris",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_paris",
+      "inV": "arpu_state_level_paris",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_paris",
+      "inV": "arpu_state_level_paris",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_paris",
+      "inV": "aov_state_level_paris",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_paris",
+      "inV": "aov_state_level_paris",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_lyon",
+      "inV": "num_orders_state_level_lyon",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_lyon",
+      "inV": "total_revenue_state_level_lyon",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_lyon",
+      "inV": "total_revenue_state_level_lyon",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_lyon",
+      "inV": "arpu_state_level_lyon",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_lyon",
+      "inV": "arpu_state_level_lyon",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_lyon",
+      "inV": "aov_state_level_lyon",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_lyon",
+      "inV": "aov_state_level_lyon",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_marseille",
+      "inV": "num_orders_state_level_marseille",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_marseille",
+      "inV": "total_revenue_state_level_marseille",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_marseille",
+      "inV": "total_revenue_state_level_marseille",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_marseille",
+      "inV": "arpu_state_level_marseille",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_marseille",
+      "inV": "arpu_state_level_marseille",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_marseille",
+      "inV": "aov_state_level_marseille",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_marseille",
+      "inV": "aov_state_level_marseille",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_rome",
+      "inV": "num_orders_state_level_rome",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_rome",
+      "inV": "total_revenue_state_level_rome",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_rome",
+      "inV": "total_revenue_state_level_rome",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_rome",
+      "inV": "arpu_state_level_rome",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_rome",
+      "inV": "arpu_state_level_rome",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_rome",
+      "inV": "aov_state_level_rome",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_rome",
+      "inV": "aov_state_level_rome",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_milan",
+      "inV": "num_orders_state_level_milan",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_milan",
+      "inV": "total_revenue_state_level_milan",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_milan",
+      "inV": "total_revenue_state_level_milan",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_milan",
+      "inV": "arpu_state_level_milan",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_milan",
+      "inV": "arpu_state_level_milan",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_milan",
+      "inV": "aov_state_level_milan",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_milan",
+      "inV": "aov_state_level_milan",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_naples",
+      "inV": "num_orders_state_level_naples",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_naples",
+      "inV": "total_revenue_state_level_naples",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_state_level_naples",
+      "inV": "total_revenue_state_level_naples",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_naples",
+      "inV": "arpu_state_level_naples",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_naples",
+      "inV": "arpu_state_level_naples",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_naples",
+      "inV": "aov_state_level_naples",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_naples",
+      "inV": "aov_state_level_naples",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_berlin_city",
+      "inV": "num_orders_city_level_berlin_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_berlin_city",
+      "inV": "total_revenue_city_level_berlin_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_berlin_city",
+      "inV": "total_revenue_city_level_berlin_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_berlin_city",
+      "inV": "arpu_city_level_berlin_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_berlin_city",
+      "inV": "arpu_city_level_berlin_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_berlin_city",
+      "inV": "aov_city_level_berlin_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_berlin_city",
+      "inV": "aov_city_level_berlin_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_munich",
+      "inV": "num_orders_city_level_munich",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_munich",
+      "inV": "total_revenue_city_level_munich",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_munich",
+      "inV": "total_revenue_city_level_munich",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_munich",
+      "inV": "arpu_city_level_munich",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_munich",
+      "inV": "arpu_city_level_munich",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_munich",
+      "inV": "aov_city_level_munich",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_munich",
+      "inV": "aov_city_level_munich",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_nuremberg",
+      "inV": "num_orders_city_level_nuremberg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_nuremberg",
+      "inV": "total_revenue_city_level_nuremberg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_nuremberg",
+      "inV": "total_revenue_city_level_nuremberg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_nuremberg",
+      "inV": "arpu_city_level_nuremberg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_nuremberg",
+      "inV": "arpu_city_level_nuremberg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_nuremberg",
+      "inV": "aov_city_level_nuremberg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_nuremberg",
+      "inV": "aov_city_level_nuremberg",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_hamburg_city",
+      "inV": "num_orders_city_level_hamburg_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_hamburg_city",
+      "inV": "total_revenue_city_level_hamburg_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_hamburg_city",
+      "inV": "total_revenue_city_level_hamburg_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_hamburg_city",
+      "inV": "arpu_city_level_hamburg_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_hamburg_city",
+      "inV": "arpu_city_level_hamburg_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_hamburg_city",
+      "inV": "aov_city_level_hamburg_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_hamburg_city",
+      "inV": "aov_city_level_hamburg_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_paris_city",
+      "inV": "num_orders_city_level_paris_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_paris_city",
+      "inV": "total_revenue_city_level_paris_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_paris_city",
+      "inV": "total_revenue_city_level_paris_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_paris_city",
+      "inV": "arpu_city_level_paris_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_paris_city",
+      "inV": "arpu_city_level_paris_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_paris_city",
+      "inV": "aov_city_level_paris_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_paris_city",
+      "inV": "aov_city_level_paris_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_lyon_city",
+      "inV": "num_orders_city_level_lyon_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_lyon_city",
+      "inV": "total_revenue_city_level_lyon_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_lyon_city",
+      "inV": "total_revenue_city_level_lyon_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_lyon_city",
+      "inV": "arpu_city_level_lyon_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_lyon_city",
+      "inV": "arpu_city_level_lyon_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_lyon_city",
+      "inV": "aov_city_level_lyon_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_lyon_city",
+      "inV": "aov_city_level_lyon_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_marseille_city",
+      "inV": "num_orders_city_level_marseille_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_marseille_city",
+      "inV": "total_revenue_city_level_marseille_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_marseille_city",
+      "inV": "total_revenue_city_level_marseille_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_marseille_city",
+      "inV": "arpu_city_level_marseille_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_marseille_city",
+      "inV": "arpu_city_level_marseille_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_marseille_city",
+      "inV": "aov_city_level_marseille_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_marseille_city",
+      "inV": "aov_city_level_marseille_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_rome_city",
+      "inV": "num_orders_city_level_rome_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_rome_city",
+      "inV": "total_revenue_city_level_rome_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_rome_city",
+      "inV": "total_revenue_city_level_rome_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_rome_city",
+      "inV": "arpu_city_level_rome_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_rome_city",
+      "inV": "arpu_city_level_rome_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_rome_city",
+      "inV": "aov_city_level_rome_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_rome_city",
+      "inV": "aov_city_level_rome_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_milan_city",
+      "inV": "num_orders_city_level_milan_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_milan_city",
+      "inV": "total_revenue_city_level_milan_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_milan_city",
+      "inV": "total_revenue_city_level_milan_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_milan_city",
+      "inV": "arpu_city_level_milan_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_milan_city",
+      "inV": "arpu_city_level_milan_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_milan_city",
+      "inV": "aov_city_level_milan_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_milan_city",
+      "inV": "aov_city_level_milan_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_naples_city",
+      "inV": "num_orders_city_level_naples_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_naples_city",
+      "inV": "total_revenue_city_level_naples_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_city_level_naples_city",
+      "inV": "total_revenue_city_level_naples_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_naples_city",
+      "inV": "arpu_city_level_naples_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_city_level_naples_city",
+      "inV": "arpu_city_level_naples_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_city_level_naples_city",
+      "inV": "aov_city_level_naples_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_city_level_naples_city",
+      "inV": "aov_city_level_naples_city",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_smartphone",
+      "inV": "num_orders_category_level_smartphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_smartphone",
+      "inV": "total_revenue_category_level_smartphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_category_level_smartphone",
+      "inV": "total_revenue_category_level_smartphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_smartphone",
+      "inV": "arpu_category_level_smartphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_smartphone",
+      "inV": "arpu_category_level_smartphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_smartphone",
+      "inV": "aov_category_level_smartphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_smartphone",
+      "inV": "aov_category_level_smartphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_laptop",
+      "inV": "num_orders_category_level_laptop",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_laptop",
+      "inV": "total_revenue_category_level_laptop",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_category_level_laptop",
+      "inV": "total_revenue_category_level_laptop",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_laptop",
+      "inV": "arpu_category_level_laptop",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_laptop",
+      "inV": "arpu_category_level_laptop",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_laptop",
+      "inV": "aov_category_level_laptop",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_laptop",
+      "inV": "aov_category_level_laptop",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_tablet",
+      "inV": "num_orders_category_level_tablet",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_tablet",
+      "inV": "total_revenue_category_level_tablet",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_category_level_tablet",
+      "inV": "total_revenue_category_level_tablet",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_tablet",
+      "inV": "arpu_category_level_tablet",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_tablet",
+      "inV": "arpu_category_level_tablet",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_tablet",
+      "inV": "aov_category_level_tablet",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_tablet",
+      "inV": "aov_category_level_tablet",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_iphone",
+      "inV": "num_orders_product_level_iphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_iphone",
+      "inV": "total_revenue_product_level_iphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_iphone",
+      "inV": "total_revenue_product_level_iphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_iphone",
+      "inV": "arpu_product_level_iphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_iphone",
+      "inV": "arpu_product_level_iphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_iphone",
+      "inV": "aov_product_level_iphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_iphone",
+      "inV": "aov_product_level_iphone",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_galaxy",
+      "inV": "num_orders_product_level_galaxy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_galaxy",
+      "inV": "total_revenue_product_level_galaxy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_galaxy",
+      "inV": "total_revenue_product_level_galaxy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_galaxy",
+      "inV": "arpu_product_level_galaxy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_galaxy",
+      "inV": "arpu_product_level_galaxy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_galaxy",
+      "inV": "aov_product_level_galaxy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_galaxy",
+      "inV": "aov_product_level_galaxy",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_pixel",
+      "inV": "num_orders_product_level_pixel",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_pixel",
+      "inV": "total_revenue_product_level_pixel",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_pixel",
+      "inV": "total_revenue_product_level_pixel",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_pixel",
+      "inV": "arpu_product_level_pixel",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_pixel",
+      "inV": "arpu_product_level_pixel",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_pixel",
+      "inV": "aov_product_level_pixel",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_pixel",
+      "inV": "aov_product_level_pixel",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_macbook",
+      "inV": "num_orders_product_level_macbook",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_macbook",
+      "inV": "total_revenue_product_level_macbook",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_macbook",
+      "inV": "total_revenue_product_level_macbook",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_macbook",
+      "inV": "arpu_product_level_macbook",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_macbook",
+      "inV": "arpu_product_level_macbook",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_macbook",
+      "inV": "aov_product_level_macbook",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_macbook",
+      "inV": "aov_product_level_macbook",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_thinkpad",
+      "inV": "num_orders_product_level_thinkpad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_thinkpad",
+      "inV": "total_revenue_product_level_thinkpad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_thinkpad",
+      "inV": "total_revenue_product_level_thinkpad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_thinkpad",
+      "inV": "arpu_product_level_thinkpad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_thinkpad",
+      "inV": "arpu_product_level_thinkpad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_thinkpad",
+      "inV": "aov_product_level_thinkpad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_thinkpad",
+      "inV": "aov_product_level_thinkpad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_dell",
+      "inV": "num_orders_product_level_dell",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_dell",
+      "inV": "total_revenue_product_level_dell",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_dell",
+      "inV": "total_revenue_product_level_dell",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_dell",
+      "inV": "arpu_product_level_dell",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_dell",
+      "inV": "arpu_product_level_dell",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_dell",
+      "inV": "aov_product_level_dell",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_dell",
+      "inV": "aov_product_level_dell",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_ipad",
+      "inV": "num_orders_product_level_ipad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_ipad",
+      "inV": "total_revenue_product_level_ipad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_ipad",
+      "inV": "total_revenue_product_level_ipad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_ipad",
+      "inV": "arpu_product_level_ipad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_ipad",
+      "inV": "arpu_product_level_ipad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_ipad",
+      "inV": "aov_product_level_ipad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_ipad",
+      "inV": "aov_product_level_ipad",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_galaxy_tab",
+      "inV": "num_orders_product_level_galaxy_tab",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_galaxy_tab",
+      "inV": "total_revenue_product_level_galaxy_tab",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_galaxy_tab",
+      "inV": "total_revenue_product_level_galaxy_tab",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_galaxy_tab",
+      "inV": "arpu_product_level_galaxy_tab",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_galaxy_tab",
+      "inV": "arpu_product_level_galaxy_tab",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_galaxy_tab",
+      "inV": "aov_product_level_galaxy_tab",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_galaxy_tab",
+      "inV": "aov_product_level_galaxy_tab",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_surface",
+      "inV": "num_orders_product_level_surface",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_surface",
+      "inV": "total_revenue_product_level_surface",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "aov_product_level_surface",
+      "inV": "total_revenue_product_level_surface",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_surface",
+      "inV": "arpu_product_level_surface",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_product_level_surface",
+      "inV": "arpu_product_level_surface",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "total_revenue_product_level_surface",
+      "inV": "aov_product_level_surface",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_orders_product_level_surface",
+      "inV": "aov_product_level_surface",
+      "label": "causal_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_germany",
+      "inV": "num_customers_state_level_berlin",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_germany",
+      "inV": "num_customers_state_level_bavaria",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_germany",
+      "inV": "num_customers_state_level_hamburg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_france",
+      "inV": "num_customers_state_level_paris",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_france",
+      "inV": "num_customers_state_level_lyon",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_france",
+      "inV": "num_customers_state_level_marseille",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_italy",
+      "inV": "num_customers_state_level_rome",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_italy",
+      "inV": "num_customers_state_level_milan",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_country_level_italy",
+      "inV": "num_customers_state_level_naples",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_smartphone",
+      "inV": "num_customers_product_level_iphone",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_smartphone",
+      "inV": "num_customers_product_level_galaxy",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_smartphone",
+      "inV": "num_customers_product_level_pixel",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_laptop",
+      "inV": "num_customers_product_level_macbook",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_laptop",
+      "inV": "num_customers_product_level_thinkpad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_laptop",
+      "inV": "num_customers_product_level_dell",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_tablet",
+      "inV": "num_customers_product_level_ipad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_tablet",
+      "inV": "num_customers_product_level_galaxy_tab",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_category_level_tablet",
+      "inV": "num_customers_product_level_surface",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_berlin",
+      "inV": "num_customers_city_level_berlin_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_bavaria",
+      "inV": "num_customers_city_level_munich",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_bavaria",
+      "inV": "num_customers_city_level_nuremberg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_hamburg",
+      "inV": "num_customers_city_level_hamburg_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_paris",
+      "inV": "num_customers_city_level_paris_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_lyon",
+      "inV": "num_customers_city_level_lyon_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_marseille",
+      "inV": "num_customers_city_level_marseille_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_rome",
+      "inV": "num_customers_city_level_rome_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_milan",
+      "inV": "num_customers_city_level_milan_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_customers_state_level_naples",
+      "inV": "num_customers_city_level_naples_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_germany",
+      "inV": "num_orders_state_level_berlin",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_germany",
+      "inV": "num_orders_state_level_bavaria",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_germany",
+      "inV": "num_orders_state_level_hamburg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_france",
+      "inV": "num_orders_state_level_paris",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_france",
+      "inV": "num_orders_state_level_lyon",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_france",
+      "inV": "num_orders_state_level_marseille",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_italy",
+      "inV": "num_orders_state_level_rome",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_italy",
+      "inV": "num_orders_state_level_milan",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_country_level_italy",
+      "inV": "num_orders_state_level_naples",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_smartphone",
+      "inV": "num_orders_product_level_iphone",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_smartphone",
+      "inV": "num_orders_product_level_galaxy",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_smartphone",
+      "inV": "num_orders_product_level_pixel",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_laptop",
+      "inV": "num_orders_product_level_macbook",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_laptop",
+      "inV": "num_orders_product_level_thinkpad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_laptop",
+      "inV": "num_orders_product_level_dell",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_tablet",
+      "inV": "num_orders_product_level_ipad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_tablet",
+      "inV": "num_orders_product_level_galaxy_tab",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_category_level_tablet",
+      "inV": "num_orders_product_level_surface",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_berlin",
+      "inV": "num_orders_city_level_berlin_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_bavaria",
+      "inV": "num_orders_city_level_munich",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_bavaria",
+      "inV": "num_orders_city_level_nuremberg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_hamburg",
+      "inV": "num_orders_city_level_hamburg_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_paris",
+      "inV": "num_orders_city_level_paris_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_lyon",
+      "inV": "num_orders_city_level_lyon_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_marseille",
+      "inV": "num_orders_city_level_marseille_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_rome",
+      "inV": "num_orders_city_level_rome_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_milan",
+      "inV": "num_orders_city_level_milan_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "num_orders_state_level_naples",
+      "inV": "num_orders_city_level_naples_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_germany",
+      "inV": "total_revenue_state_level_berlin",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_germany",
+      "inV": "total_revenue_state_level_bavaria",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_germany",
+      "inV": "total_revenue_state_level_hamburg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_france",
+      "inV": "total_revenue_state_level_paris",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_france",
+      "inV": "total_revenue_state_level_lyon",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_france",
+      "inV": "total_revenue_state_level_marseille",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_italy",
+      "inV": "total_revenue_state_level_rome",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_italy",
+      "inV": "total_revenue_state_level_milan",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_country_level_italy",
+      "inV": "total_revenue_state_level_naples",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_smartphone",
+      "inV": "total_revenue_product_level_iphone",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_smartphone",
+      "inV": "total_revenue_product_level_galaxy",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_smartphone",
+      "inV": "total_revenue_product_level_pixel",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_laptop",
+      "inV": "total_revenue_product_level_macbook",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_laptop",
+      "inV": "total_revenue_product_level_thinkpad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_laptop",
+      "inV": "total_revenue_product_level_dell",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_tablet",
+      "inV": "total_revenue_product_level_ipad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_tablet",
+      "inV": "total_revenue_product_level_galaxy_tab",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_category_level_tablet",
+      "inV": "total_revenue_product_level_surface",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_berlin",
+      "inV": "total_revenue_city_level_berlin_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_bavaria",
+      "inV": "total_revenue_city_level_munich",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_bavaria",
+      "inV": "total_revenue_city_level_nuremberg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_hamburg",
+      "inV": "total_revenue_city_level_hamburg_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_paris",
+      "inV": "total_revenue_city_level_paris_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_lyon",
+      "inV": "total_revenue_city_level_lyon_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_marseille",
+      "inV": "total_revenue_city_level_marseille_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_rome",
+      "inV": "total_revenue_city_level_rome_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_milan",
+      "inV": "total_revenue_city_level_milan_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "total_revenue_state_level_naples",
+      "inV": "total_revenue_city_level_naples_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_germany",
+      "inV": "arpu_state_level_berlin",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_germany",
+      "inV": "arpu_state_level_bavaria",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_germany",
+      "inV": "arpu_state_level_hamburg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_france",
+      "inV": "arpu_state_level_paris",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_france",
+      "inV": "arpu_state_level_lyon",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_france",
+      "inV": "arpu_state_level_marseille",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_italy",
+      "inV": "arpu_state_level_rome",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_italy",
+      "inV": "arpu_state_level_milan",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_country_level_italy",
+      "inV": "arpu_state_level_naples",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_smartphone",
+      "inV": "arpu_product_level_iphone",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_smartphone",
+      "inV": "arpu_product_level_galaxy",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_smartphone",
+      "inV": "arpu_product_level_pixel",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_laptop",
+      "inV": "arpu_product_level_macbook",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_laptop",
+      "inV": "arpu_product_level_thinkpad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_laptop",
+      "inV": "arpu_product_level_dell",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_tablet",
+      "inV": "arpu_product_level_ipad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_tablet",
+      "inV": "arpu_product_level_galaxy_tab",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_category_level_tablet",
+      "inV": "arpu_product_level_surface",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_berlin",
+      "inV": "arpu_city_level_berlin_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_bavaria",
+      "inV": "arpu_city_level_munich",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_bavaria",
+      "inV": "arpu_city_level_nuremberg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_hamburg",
+      "inV": "arpu_city_level_hamburg_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_paris",
+      "inV": "arpu_city_level_paris_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_lyon",
+      "inV": "arpu_city_level_lyon_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_marseille",
+      "inV": "arpu_city_level_marseille_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_rome",
+      "inV": "arpu_city_level_rome_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_milan",
+      "inV": "arpu_city_level_milan_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "arpu_state_level_naples",
+      "inV": "arpu_city_level_naples_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_germany",
+      "inV": "aov_state_level_berlin",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_germany",
+      "inV": "aov_state_level_bavaria",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_germany",
+      "inV": "aov_state_level_hamburg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_france",
+      "inV": "aov_state_level_paris",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_france",
+      "inV": "aov_state_level_lyon",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_france",
+      "inV": "aov_state_level_marseille",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_italy",
+      "inV": "aov_state_level_rome",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_italy",
+      "inV": "aov_state_level_milan",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_country_level_italy",
+      "inV": "aov_state_level_naples",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_smartphone",
+      "inV": "aov_product_level_iphone",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_smartphone",
+      "inV": "aov_product_level_galaxy",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_smartphone",
+      "inV": "aov_product_level_pixel",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_laptop",
+      "inV": "aov_product_level_macbook",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_laptop",
+      "inV": "aov_product_level_thinkpad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_laptop",
+      "inV": "aov_product_level_dell",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_tablet",
+      "inV": "aov_product_level_ipad",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_tablet",
+      "inV": "aov_product_level_galaxy_tab",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_category_level_tablet",
+      "inV": "aov_product_level_surface",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_berlin",
+      "inV": "aov_city_level_berlin_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_bavaria",
+      "inV": "aov_city_level_munich",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_bavaria",
+      "inV": "aov_city_level_nuremberg",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_hamburg",
+      "inV": "aov_city_level_hamburg_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_paris",
+      "inV": "aov_city_level_paris_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_lyon",
+      "inV": "aov_city_level_lyon_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_marseille",
+      "inV": "aov_city_level_marseille_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_rome",
+      "inV": "aov_city_level_rome_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_milan",
+      "inV": "aov_city_level_milan_city",
+      "label": "hierarchical_relationship"
+    },
+    {
+      "outV": "aov_state_level_naples",
+      "inV": "aov_city_level_naples_city",
+      "label": "hierarchical_relationship"
+    }
+  ]
+}

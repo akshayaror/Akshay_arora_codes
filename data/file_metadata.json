@@ -1,0 +1,150 @@
+[
+    {
+        "filename": "customers.csv",
+        "columns": [
+            "customer_id",
+            "country",
+            "state",
+            "city",
+            "age",
+            "gender",
+            "segment",
+            "start_date"
+        ],
+        "description": "Contains customer master data including location, demographics, and segment."
+    },
+    {
+        "filename": "products.csv",
+        "columns": [
+            "product_id",
+            "category",
+            "product_name",
+            "unit_price"
+        ],
+        "description": "Contains product catalog with categories, names, and unit prices."
+    },
+    {
+        "filename": "orders.csv",
+        "columns": [
+            "order_id",
+            "customer_id",
+            "date",
+            "channel",
+            "order_value",
+            "status"
+        ],
+        "description": "Contains order-level data with assigned customer, order date, channel, value, and status."
+    },
+    {
+        "filename": "order_products.csv",
+        "columns": [
+            "order_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount"
+        ],
+        "description": "Contains the products per order including quantity, unit price, and any discount applied."
+    },
+    {
+        "filename": "country_level.csv",
+        "columns": [
+            "date",
+            "country",
+            "total_revenue_eur",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "avg_order_value"
+        ],
+        "description": "Aggregated metrics at country level per week."
+    },
+    {
+        "filename": "state_level.csv",
+        "columns": [
+            "date",
+            "country",
+            "state",
+            "total_revenue_eur",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "avg_order_value"
+        ],
+        "description": "Aggregated metrics at state level per week."
+    },
+    {
+        "filename": "city_level.csv",
+        "columns": [
+            "date",
+            "country",
+            "state",
+            "city",
+            "total_revenue_eur",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "avg_order_value"
+        ],
+        "description": "Aggregated metrics at city level per week."
+    },
+    {
+        "filename": "category_level.csv",
+        "columns": [
+            "date",
+            "category",
+            "total_revenue_eur",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "avg_order_value"
+        ],
+        "description": "Aggregated metrics at product category level per week."
+    },
+    {
+        "filename": "category_state_level.csv",
+        "columns": [
+            "date",
+            "category",
+            "country",
+            "state",
+            "total_revenue_eur",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "avg_order_value"
+        ],
+        "description": "Aggregated metrics at category and state level per week."
+    },
+    {
+        "filename": "category_city_level.csv",
+        "columns": [
+            "date",
+            "category",
+            "country",
+            "state",
+            "city",
+            "total_revenue_eur",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "avg_order_value"
+        ],
+        "description": "Aggregated metrics at category and city level per week."
+    },
+    {
+        "filename": "product_level.csv",
+        "columns": [
+            "date",
+            "product_id",
+            "product_name",
+            "category",
+            "total_revenue_eur",
+            "num_customers",
+            "num_orders",
+            "arpu",
+            "avg_order_value"
+        ],
+        "description": "Aggregated metrics at product level per week."
+    }
+]
